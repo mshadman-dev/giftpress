@@ -1,14 +1,22 @@
+import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import ProductCard from "./ProductCard";
 import { products } from "../data/products";
+import { fadeUp } from "../animations";
 
 export default function Bestsellers() {
   const bestsellers = products.slice(0, 6);
 
   return (
-    <section className="container-lux py-24">
+    <motion.section
+      className="container-lux py-24"
+      variants={fadeUp}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <div className="flex items-end justify-between gap-6 flex-wrap">
         <SectionHeading
           align="left"
@@ -28,6 +36,6 @@ export default function Bestsellers() {
           <ProductCard key={product.id} product={product} />
         ))}
       </div>
-    </section>
+    </motion.section>
   );
 }

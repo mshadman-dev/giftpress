@@ -1,9 +1,20 @@
+import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 import { getWhatsAppLink } from "../data/site";
+import { fadeUp, buttonHover } from "../animations";
+import { useMagneticButton } from "../hooks/useMicroInteractions";
 
 export default function CTASection() {
+  const magnetic = useMagneticButton();
+
   return (
-    <section className="container-lux py-24">
+    <motion.section
+      className="container-lux py-24"
+      variants={fadeUp}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <div className="relative overflow-hidden rounded-3xl bg-emerald-deep text-cream px-8 py-16 md:px-16 md:py-24 text-center">
         <div
           className="absolute inset-0 opacity-10"
@@ -21,16 +32,21 @@ export default function CTASection() {
             Chat with us on WhatsApp — we'll help you choose, personalize and
             deliver.
           </p>
-          <a
+          <motion.a
             href={getWhatsAppLink()}
             target="_blank"
             rel="noreferrer"
+            style={{ x: magnetic.x, y: magnetic.y, scale: magnetic.scale }}
+            whileHover={buttonHover}
+            whileTap={{ scale: 0.98 }}
+            onMouseMove={magnetic.onMove}
+            onMouseLeave={magnetic.onLeave}
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-gold text-charcoal px-7 py-3.5 font-medium hover:bg-cream transition-colors"
           >
             <MessageCircle size={16} /> Order on WhatsApp
-          </a>
+          </motion.a>
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

@@ -8,8 +8,11 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
+import { useLenis } from "./lib/lenis";
 
 export default function App() {
+  useLenis();
+
   return (
     <Routes>
       <Route element={<Layout />}>

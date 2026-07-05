@@ -1,5 +1,7 @@
+import { motion } from "framer-motion";
 import { Package, Heart, Sparkles, Truck, Building2 } from "lucide-react";
 import SectionHeading from "./SectionHeading";
+import { fadeUp, staggerContainer, staggerItem, hoverLift } from "../animations";
 
 const SERVICES = [
   {
@@ -32,16 +34,30 @@ const SERVICES = [
 export default function Services() {
   return (
     <section className="bg-cream-warm">
-      <div className="container-lux py-24">
+      <motion.div
+        className="container-lux py-24"
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
         <SectionHeading
           eyebrow="Our Studio"
           title="Premium services, delivered with care"
         />
 
-        <div className="mt-14 grid md:grid-cols-3 lg:grid-cols-5 gap-5">
+        <motion.div
+          className="mt-14 grid md:grid-cols-3 lg:grid-cols-5 gap-5"
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+        >
           {SERVICES.map(({ icon: Icon, title, description }) => (
-            <div
+            <motion.div
               key={title}
+              variants={staggerItem}
+              whileHover={hoverLift}
               className="bg-card rounded-2xl p-6 border border-border/70 hover:border-gold/60 transition-colors"
             >
               <div className="w-11 h-11 rounded-full bg-emerald-deep text-cream flex items-center justify-center">
@@ -51,10 +67,10 @@ export default function Services() {
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 {description}
               </p>
-            </div>
+            </motion.div>
           ))}
-        </div>
-      </div>
+        </motion.div>
+      </motion.div>
     </section>
   );
 }

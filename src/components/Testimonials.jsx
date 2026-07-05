@@ -1,5 +1,7 @@
+import { motion } from "framer-motion";
 import { Star } from "lucide-react";
 import SectionHeading from "./SectionHeading";
+import { fadeUp, staggerContainer, staggerItem, hoverLift } from "../animations";
 
 const TESTIMONIALS = [
   {
@@ -24,13 +26,27 @@ const TESTIMONIALS = [
 
 export default function Testimonials() {
   return (
-    <section className="container-lux py-24">
+    <motion.section
+      className="container-lux py-24"
+      variants={fadeUp}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <SectionHeading eyebrow="Kind Words" title="What our customers say" />
 
-      <div className="mt-14 grid md:grid-cols-3 gap-6 md:gap-8">
+      <motion.div
+        className="mt-14 grid md:grid-cols-3 gap-6 md:gap-8"
+        variants={staggerContainer}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
         {TESTIMONIALS.map((testimonial) => (
-          <figure
+          <motion.figure
             key={testimonial.name}
+            variants={staggerItem}
+            whileHover={hoverLift}
             className="bg-card border border-border rounded-2xl p-8"
           >
             <div className="flex gap-1 text-gold">
@@ -45,9 +61,9 @@ export default function Testimonials() {
               <div className="font-medium text-charcoal">{testimonial.name}</div>
               <div className="text-muted-foreground">{testimonial.context}</div>
             </figcaption>
-          </figure>
+          </motion.figure>
         ))}
-      </div>
-    </section>
+      </motion.div>
+    </motion.section>
   );
 }
