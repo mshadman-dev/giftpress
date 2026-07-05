@@ -32,7 +32,7 @@ export default function Navbar() {
             The Gift Press
           </span>
           <span className="hidden sm:inline text-[10px] uppercase tracking-[0.3em] text-emerald-soft">
-            Bengaluru
+            Udupi
           </span>
         </Link>
 

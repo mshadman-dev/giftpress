@@ -11,7 +11,7 @@ const FAQS = [
   {
     question: "Do you deliver across India?",
     answer:
-      "Yes. Same-day delivery is available across Bengaluru, and we ship pan-India in 2–4 working days.",
+      "Yes. Same-day delivery is available across Udupi, and we ship pan-India in 2–4 working days.",
   },
   {
     question: "Can I personalize the gift?",

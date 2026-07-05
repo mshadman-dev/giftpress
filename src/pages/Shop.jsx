@@ -23,7 +23,7 @@ export default function Shop() {
         <SectionHeading
           eyebrow="The Collection"
           title="Shop the studio"
-          description="Every gift is styled and packaged by hand in our Bengaluru studio. Filter by category or occasion."
+          description="Every gift is styled and packaged by hand in our Udupi studio. Filter by category or occasion."
         />
       </section>
 

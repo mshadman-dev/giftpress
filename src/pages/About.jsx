@@ -6,7 +6,7 @@ import heroImage from "../assets/hero-BWevJdbL.jpg";
 
 const FACTS = [
   { label: "Founded by", value: "Munir MK" },
-  { label: "Located", value: "Bengaluru, IN" },
+  { label: "Located", value: "Udupi, IN" },
   { label: "Gifts delivered", value: "2,000+" },
   { label: "Rating", value: "4.9 / 5" },
 ];
@@ -37,7 +37,7 @@ export default function About() {
             title="A studio built on the belief that gifts should feel like memories."
           />
           <p className="mt-6 text-muted-foreground leading-relaxed">
-            The Gift Press is a premium gifting studio in Bengaluru. We
+            The Gift Press is a premium gifting studio in Udupi. We
             specialize in handcrafted hampers, flowers, personalized gifts,
             celebration boxes and premium gifting experiences.
           </p>

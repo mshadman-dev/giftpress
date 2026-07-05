@@ -48,7 +48,7 @@ export default function Contact() {
           </div>
           <div className="mt-5 font-display text-xl text-emerald-deep">Studio</div>
           <div className="mt-1 text-muted-foreground">
-            Bengaluru, Karnataka, India
+            Udupi, Karnataka, India
             <br />
             By appointment
           </div>

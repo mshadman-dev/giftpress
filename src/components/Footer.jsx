@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="lg:col-span-2 max-w-md">
           <div className="font-display text-2xl">The Gift Press</div>
           <p className="mt-3 text-cream/70 leading-relaxed">
-            Crafting memories with love — a premium gifting studio in Bengaluru,
+            Crafting memories with love — a premium gifting studio in Udupi,
             handcrafting hampers, bouquets and personalized keepsakes for every
             occasion.
           </p>
@@ -76,7 +76,7 @@ export default function Footer() {
           <p className="text-sm text-cream/80 flex items-start gap-2">
             <MapPin size={16} className="mt-0.5 shrink-0" />
             <span>
-              Bengaluru, Karnataka, India
+              Udupi, Karnataka, India
               <br />
               By appointment
             </span>
@@ -99,7 +99,7 @@ export default function Footer() {
       <div className="border-t border-cream/10">
         <div className="container-lux py-6 flex flex-col sm:flex-row gap-2 justify-between text-xs text-cream/60">
           <div>© {year} The Gift Press. All rights reserved.</div>
-          <div>Handcrafted in Bengaluru with love.</div>
+          <div>Handcrafted in Udupi with love.</div>
         </div>
       </div>
     </footer>

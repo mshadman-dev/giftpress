@@ -28,7 +28,7 @@ export default function Terms() {
 
         <h3 className="font-display text-xl text-emerald-deep">Delivery</h3>
         <p>
-          Same-day delivery is available across Bengaluru for orders
+          Same-day delivery is available across Udupi for orders
           confirmed before 1 PM. Pan-India delivery is completed in 2–4
           working days. Delivery timelines depend on courier partners and
           cannot always be guaranteed.

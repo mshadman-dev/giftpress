@@ -10,7 +10,7 @@ const SERVICES = [
   {
     icon: Heart,
     title: "Handcrafted with Love",
-    description: "Each hamper is styled by hand in our Bengaluru studio.",
+    description: "Each hamper is styled by hand in our Udupi studio.",
   },
   {
     icon: Sparkles,
@@ -20,7 +20,7 @@ const SERVICES = [
   {
     icon: Truck,
     title: "Same Day Delivery",
-    description: "Bengaluru city-wide, for orders placed before 1 PM.",
+    description: "Udupi city-wide, for orders placed before 1 PM.",
   },
   {
     icon: Building2,
