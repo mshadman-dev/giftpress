@@ -44,7 +44,7 @@ export default function FAQ() {
         <div className="divide-y divide-border">
           {FAQS.map((faq) => (
             <details key={faq.question} className="group py-5">
-              <summary className="cursor-pointer flex items-center justify-between gap-6 list-none">
+              <summary className="cursor-pointer flex items-center justify-between gap-6 list-none rounded-xl px-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream">
                 <span className="font-display text-lg text-emerald-deep">{faq.question}</span>
                 <span className="text-gold text-2xl transition-transform group-open:rotate-45">
                   +

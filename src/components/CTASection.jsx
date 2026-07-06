@@ -13,9 +13,9 @@ export default function CTASection() {
       variants={fadeUp}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, amount: 0.2 }}
+      viewport={{ once: true, amount: 0.16 }}
     >
-      <div className="relative overflow-hidden rounded-3xl bg-emerald-deep text-cream px-8 py-16 md:px-16 md:py-24 text-center">
+      <div className="relative overflow-hidden rounded-[1.75rem] bg-emerald-deep text-cream px-8 py-16 md:px-16 md:py-24 text-center shadow-lift">
         <div
           className="absolute inset-0 opacity-10"
           style={{
@@ -41,7 +41,7 @@ export default function CTASection() {
             whileTap={{ scale: 0.98 }}
             onMouseMove={magnetic.onMove}
             onMouseLeave={magnetic.onLeave}
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-gold text-charcoal px-7 py-3.5 font-medium hover:bg-cream transition-colors"
+            className="mt-8 inline-flex items-center gap-2 rounded-full bg-gold text-charcoal px-7 py-3.5 font-medium hover:bg-cream transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-emerald-deep"
           >
             <MessageCircle size={16} /> Order on WhatsApp
           </motion.a>

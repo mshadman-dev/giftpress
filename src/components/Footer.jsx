@@ -21,7 +21,7 @@ export default function Footer() {
               href={getWhatsAppLink()}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-cream/30 px-4 py-2 text-sm hover:bg-cream hover:text-emerald-deep transition"
+              className="inline-flex items-center gap-2 rounded-full border border-cream/30 px-4 py-2 text-sm hover:bg-cream hover:text-emerald-deep transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-emerald-deep"
             >
               <MessageCircle size={16} /> {PHONE_DISPLAY}
             </a>
@@ -29,7 +29,7 @@ export default function Footer() {
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-cream/30 px-4 py-2 text-sm hover:bg-cream hover:text-emerald-deep transition"
+              className="inline-flex items-center gap-2 rounded-full border border-cream/30 px-4 py-2 text-sm hover:bg-cream hover:text-emerald-deep transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-emerald-deep"
             >
               <InstagramIcon size={16} /> @{INSTAGRAM_HANDLE}
             </a>

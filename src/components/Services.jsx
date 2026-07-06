@@ -39,7 +39,7 @@ export default function Services() {
         variants={fadeUp}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.16 }}
       >
         <SectionHeading
           eyebrow="Our Studio"
@@ -51,14 +51,14 @@ export default function Services() {
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.14 }}
         >
           {SERVICES.map(({ icon: Icon, title, description }) => (
             <motion.div
               key={title}
               variants={staggerItem}
               whileHover={hoverLift}
-              className="bg-card rounded-2xl p-6 border border-border/70 hover:border-gold/60 transition-colors"
+              className="bg-card rounded-[1.35rem] p-6 border border-border/70 hover:border-gold/60 transition-colors shadow-soft"
             >
               <div className="w-11 h-11 rounded-full bg-emerald-deep text-cream flex items-center justify-center">
                 <Icon size={18} />

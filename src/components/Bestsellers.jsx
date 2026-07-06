@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import ProductCard from "./ProductCard";
 import { products } from "../data/products";
-import { fadeUp } from "../animations";
+import { fadeUp, staggerContainer } from "../animations";
 
 export default function Bestsellers() {
   const bestsellers = products.slice(0, 6);
@@ -15,7 +15,7 @@ export default function Bestsellers() {
       variants={fadeUp}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, amount: 0.2 }}
+      viewport={{ once: true, amount: 0.16 }}
     >
       <div className="flex items-end justify-between gap-6 flex-wrap">
         <SectionHeading
@@ -31,11 +31,17 @@ export default function Bestsellers() {
         </Link>
       </div>
 
-      <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      <motion.div
+        className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
+        variants={staggerContainer}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.14 }}
+      >
         {bestsellers.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
-      </div>
+      </motion.div>
     </motion.section>
   );
 }

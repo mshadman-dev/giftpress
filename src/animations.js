@@ -4,14 +4,17 @@ const REDUCED_MOTION = { duration: 0.01, ease: "linear" };
 export const fadeUp = {
   hidden: {
     opacity: 0,
-    y: 24,
+    y: 16,
+    scale: 0.995,
   },
   visible: {
     opacity: 1,
     y: 0,
+    scale: 1,
     transition: {
-      duration: 0.7,
+      duration: 0.55,
       ease: SOFT_EASE,
+      delay: 0.01,
     },
   },
 };
@@ -19,13 +22,17 @@ export const fadeUp = {
 export const revealMask = {
   hidden: {
     opacity: 0,
-    scale: 1.02,
+    scale: 1.03,
+    y: 18,
+    clipPath: "inset(0 0 100% 0)",
   },
   visible: {
     opacity: 1,
     scale: 1,
+    y: 0,
+    clipPath: "inset(0 0 0% 0)",
     transition: {
-      duration: 0.8,
+      duration: 0.95,
       ease: SOFT_EASE,
     },
   },
@@ -68,8 +75,8 @@ export const staggerContainer = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.05,
-      delayChildren: 0.02,
+      staggerChildren: 0.06,
+      delayChildren: 0.04,
     },
   },
 };
@@ -77,13 +84,15 @@ export const staggerContainer = {
 export const staggerItem = {
   hidden: {
     opacity: 0,
-    y: 16,
+    y: 10,
+    scale: 0.995,
   },
   visible: {
     opacity: 1,
     y: 0,
+    scale: 1,
     transition: {
-      duration: 0.55,
+      duration: 0.45,
       ease: SOFT_EASE,
     },
   },
@@ -105,30 +114,29 @@ export const zoom = {
 };
 
 export const hoverLift = {
-  y: -4,
-  scale: 1.008,
-  boxShadow: "0 18px 44px -24px rgba(17, 24, 39, 0.16)",
+  y: -2,
+  scale: 1.003,
+  boxShadow: "0 16px 40px -24px rgba(17, 24, 39, 0.18)",
   transition: {
     type: "spring",
     stiffness: 220,
-    damping: 26,
+    damping: 24,
     mass: 0.8,
   },
 };
 
 export const hoverZoom = {
-  scale: 1.015,
+  scale: 1.01,
   transition: {
-    duration: 0.25,
+    duration: 0.2,
     ease: SOFT_EASE,
   },
 };
 
 export const buttonHover = {
-  scale: 1.01,
-  y: -1,
+  scale: 1.004,
   transition: {
-    duration: 0.18,
+    duration: 0.16,
     ease: SOFT_EASE,
   },
 };

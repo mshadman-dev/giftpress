@@ -1,8 +1,7 @@
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 import { getWhatsAppLink } from "../data/site";
-import { buttonHover, fadeUp, hoverLift, hoverZoom } from "../animations";
-import { useCursorGlow, useParallaxCard } from "../hooks/useMicroInteractions";
+import { buttonHover, hoverLift, hoverZoom, staggerItem } from "../animations";
 
 const BADGE_STYLES = {
   "Best Seller": "bg-emerald-deep text-cream",
@@ -12,41 +11,29 @@ const BADGE_STYLES = {
 
 export default function ProductCard({ product }) {
   const { title, image, badge, description, price } = product;
-  const parallax = useParallaxCard();
-  const glow = useCursorGlow();
+  const prefersReducedMotion = useReducedMotion();
 
   return (
     <motion.article
       className="card-lux group flex flex-col relative overflow-hidden"
-      variants={fadeUp}
+      variants={staggerItem}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
-      whileHover={hoverLift}
-      style={{ x: parallax.x, y: parallax.y, rotateX: parallax.rotateX, rotateY: parallax.rotateY, scale: parallax.scale }}
-      onMouseMove={(event) => {
-        parallax.onMove(event);
-        glow.onMove(event);
-      }}
-      onMouseLeave={() => {
-        parallax.onLeave();
-        glow.onLeave();
-      }}
+      whileHover={prefersReducedMotion ? { scale: 1 } : hoverLift}
     >
       <motion.div
-        className="absolute inset-0 rounded-[inherit] pointer-events-none opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-        style={{
-          background: `radial-gradient(220px circle at ${glow.glow.x}px ${glow.glow.y}px, rgba(255,255,255,0.18), transparent 65%)`,
-          opacity: glow.glow.opacity,
-        }}
+        className="pointer-events-none absolute inset-0 rounded-[inherit] border border-transparent transition-colors duration-300 group-hover:border-gold/50"
+        initial={false}
+        animate={{ boxShadow: prefersReducedMotion ? "none" : "inset 0 0 0 1px rgba(212,175,55,0.12)" }}
       />
       <div className="relative aspect-[4/5] overflow-hidden bg-muted">
         <motion.img
           src={image}
           alt={title}
           loading="lazy"
-          whileHover={hoverZoom}
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          whileHover={prefersReducedMotion ? { scale: 1 } : hoverZoom}
+          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         {badge && (
           <span
@@ -74,8 +61,10 @@ export default function ProductCard({ product }) {
             href={getWhatsAppLink(title)}
             target="_blank"
             rel="noreferrer"
-            whileHover={buttonHover}
+            whileHover={prefersReducedMotion ? { scale: 1 } : { y: -2, scale: 1.01, transition: { duration: 0.2, ease: [0.22, 1, 0.36, 1] } }}
             whileTap={{ scale: 0.98 }}
+            initial={false}
+            animate={{ y: 0, opacity: 1 }}
             className="inline-flex items-center gap-1.5 rounded-full bg-emerald-deep text-cream px-4 py-2.5 text-xs tracking-wide hover:bg-charcoal transition-colors"
           >
             <MessageCircle size={14} /> Order

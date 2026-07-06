@@ -31,7 +31,7 @@ export default function Testimonials() {
       variants={fadeUp}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, amount: 0.2 }}
+      viewport={{ once: true, amount: 0.16 }}
     >
       <SectionHeading eyebrow="Kind Words" title="What our customers say" />
 
@@ -40,14 +40,14 @@ export default function Testimonials() {
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.14 }}
       >
         {TESTIMONIALS.map((testimonial) => (
           <motion.figure
             key={testimonial.name}
             variants={staggerItem}
             whileHover={hoverLift}
-            className="bg-card border border-border rounded-2xl p-8"
+            className="bg-card border border-border rounded-[1.35rem] p-8 shadow-soft"
           >
             <div className="flex gap-1 text-gold">
               {Array.from({ length: 5 }).map((_, i) => (

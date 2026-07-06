@@ -27,7 +27,7 @@ export default function SectionHeading({
     >
       <motion.div variants={fadeUp} className="flex items-center gap-3">
         <span className="gold-rule"></span>
-        <span className="eyebrow">{eyebrow}</span>
+        <span className="eyebrow tracking-[0.24em]">{eyebrow}</span>
         {align === "center" && <span className="gold-rule"></span>}
       </motion.div>
       <motion.h2
