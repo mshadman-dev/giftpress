@@ -1,9 +1,14 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { fadeLeft, fadeRight, buttonHover, revealMask } from "../animations";
+import {
+  fadeLeft,
+  fadeRight,
+  buttonHover,
+  revealMask,
+} from "../../../animations";
 import { Link } from "react-router-dom";
 import { MessageCircle, ArrowRight, Star } from "lucide-react";
-import { getWhatsAppLink } from "../data/site";
-import heroImage from "../assets/hero-BWevJdbL.jpg";
+import { getWhatsAppLink } from "../../../data/site";
+import heroImage from "../../../assets/hero-BWevJdbL.jpg";
 
 export default function Hero() {
   const prefersReducedMotion = useReducedMotion();

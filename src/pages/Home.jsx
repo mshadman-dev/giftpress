@@ -1,4 +1,4 @@
-import Hero from "../components/Hero";
+import Hero from "../features/home/components/Hero";
 import StatsBar from "../components/StatsBar";
 import FeaturedCategories from "../components/FeaturedCategories";
 import OccasionBanner from "../components/OccasionBanner";
