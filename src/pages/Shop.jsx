@@ -9,10 +9,8 @@ export default function Shop() {
 
   const filteredProducts = useMemo(() => {
     return products.filter((product) => {
-      const matchesCategory =
-        category === "All categories" || product.category === category;
-      const matchesOccasion =
-        occasion === "All occasions" || product.occasions.includes(occasion);
+      const matchesCategory = category === "All categories" || product.category === category;
+      const matchesOccasion = occasion === "All occasions" || product.occasions.includes(occasion);
       return matchesCategory && matchesOccasion;
     });
   }, [category, occasion]);

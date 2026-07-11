@@ -38,8 +38,7 @@ export const products = [
     title: "Ivory Rose Bouquet",
     image: catFlowers,
     badge: null,
-    description:
-      "Twelve fresh white roses with eucalyptus, wrapped in kraft cream paper.",
+    description: "Twelve fresh white roses with eucalyptus, wrapped in kraft cream paper.",
     price: "1,299",
     category: "Fresh Flowers",
     occasions: ["Anniversary", "Flowers"],
@@ -49,8 +48,7 @@ export const products = [
     title: "Warm Glow Name Lamp",
     image: catLed,
     badge: "New Arrival",
-    description:
-      "Hand-carved wooden name lamp with soft LED lighting. Personalized in any name.",
+    description: "Hand-carved wooden name lamp with soft LED lighting. Personalized in any name.",
     price: "999",
     category: "LED Name Lamps",
     occasions: ["Personalized"],
@@ -60,8 +58,7 @@ export const products = [
     title: "Little One Welcome Crate",
     image: catBaby,
     badge: "Premium",
-    description:
-      "Plush teddies, cotton booties and a soft knit blanket in a wooden crate.",
+    description: "Plush teddies, cotton booties and a soft knit blanket in a wooden crate.",
     price: "2,299",
     category: "Baby Hampers",
     occasions: ["Baby"],
@@ -82,8 +79,7 @@ export const products = [
     title: "Gilded Vows Wedding Box",
     image: catWedding,
     badge: "Premium",
-    description:
-      "Silk-lined box with fragrance, dried roses, and a personalized couple keepsake.",
+    description: "Silk-lined box with fragrance, dried roses, and a personalized couple keepsake.",
     price: "3,499",
     category: "Wedding Hampers",
     occasions: ["Wedding"],
@@ -93,8 +89,7 @@ export const products = [
     title: "Rose Currency Bouquet",
     image: catMoney,
     badge: null,
-    description:
-      "A memorable way to gift cash — folded as roses and wrapped in cream paper.",
+    description: "A memorable way to gift cash — folded as roses and wrapped in cream paper.",
     price: "899",
     category: "Money Bouquets",
     occasions: ["Festival"],

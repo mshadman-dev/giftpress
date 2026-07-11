@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { fadeLeft, fadeRight, buttonHover, hoverZoom, revealMask } from "../animations";
+import { fadeLeft, fadeRight, buttonHover, revealMask } from "../animations";
 import { Link } from "react-router-dom";
 import { MessageCircle, ArrowRight, Star } from "lucide-react";
 import { getWhatsAppLink } from "../data/site";
@@ -63,10 +63,22 @@ export default function Hero() {
           </motion.div>
 
           <h1 className="mt-6 font-display text-5xl md:text-6xl lg:text-7xl leading-[0.95] tracking-[-0.02em] text-emerald-deep">
-            <motion.span custom={0} initial="hidden" animate="visible" variants={lineReveal} className="block">
+            <motion.span
+              custom={0}
+              initial="hidden"
+              animate="visible"
+              variants={lineReveal}
+              className="block"
+            >
               Every Gift
             </motion.span>
-            <motion.span custom={1} initial="hidden" animate="visible" variants={lineReveal} className="mt-1 block">
+            <motion.span
+              custom={1}
+              initial="hidden"
+              animate="visible"
+              variants={lineReveal}
+              className="mt-1 block"
+            >
               <em className="not-italic text-gold">Tells</em> a Story.
             </motion.span>
           </h1>
@@ -77,8 +89,8 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 max-w-lg text-lg text-muted-foreground leading-relaxed"
           >
-            Beautifully crafted hampers, bouquets, personalized gifts and
-            celebration boxes designed to make every occasion unforgettable.
+            Beautifully crafted hampers, bouquets, personalized gifts and celebration boxes designed
+            to make every occasion unforgettable.
           </motion.p>
 
           <motion.div className="mt-9 flex flex-wrap gap-3">
@@ -105,7 +117,10 @@ export default function Hero() {
               whileHover={prefersReducedMotion ? { scale: 1 } : buttonHover}
               whileTap={{ scale: 0.98 }}
             >
-              <Link to="/shop" className="btn-outline-emerald focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream">
+              <Link
+                to="/shop"
+                className="btn-outline-emerald focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
+              >
                 Explore Collection <ArrowRight size={16} />
               </Link>
             </motion.div>
@@ -134,7 +149,10 @@ export default function Hero() {
           animate="visible"
           transition={{ delay: 0.1, duration: 0.75 }}
         >
-          <div className="absolute -inset-6 rounded-[2rem] -rotate-2 blur-3xl bg-gold/20 opacity-40" aria-hidden="true" />
+          <div
+            className="absolute -inset-6 rounded-[2rem] -rotate-2 blur-3xl bg-gold/20 opacity-40"
+            aria-hidden="true"
+          />
 
           <motion.div
             variants={revealMask}
@@ -166,9 +184,7 @@ export default function Hero() {
               Same-day
             </div>
 
-            <div className="font-display text-lg text-emerald-deep">
-              Udupi delivery
-            </div>
+            <div className="font-display text-lg text-emerald-deep">Udupi delivery</div>
           </motion.div>
         </motion.div>
       </div>

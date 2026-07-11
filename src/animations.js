@@ -1,6 +1,4 @@
 const SOFT_EASE = [0.22, 1, 0.36, 1];
-const REDUCED_MOTION = { duration: 0.01, ease: "linear" };
-
 export const fadeUp = {
   hidden: {
     opacity: 0,

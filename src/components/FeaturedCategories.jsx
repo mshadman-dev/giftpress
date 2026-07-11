@@ -38,7 +38,6 @@ function CategoryCard({ category }) {
 }
 
 export default function FeaturedCategories() {
-  const prefersReducedMotion = useReducedMotion();
 
   return (
     <motion.section

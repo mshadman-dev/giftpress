@@ -37,15 +37,13 @@ export default function About() {
             title="A studio built on the belief that gifts should feel like memories."
           />
           <p className="mt-6 text-muted-foreground leading-relaxed">
-            The Gift Press is a premium gifting studio in Udupi. We
-            specialize in handcrafted hampers, flowers, personalized gifts,
-            celebration boxes and premium gifting experiences.
+            The Gift Press is a premium gifting studio in Udupi. We specialize in handcrafted
+            hampers, flowers, personalized gifts, celebration boxes and premium gifting experiences.
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            Every gift is thoughtfully designed to create unforgettable
-            memories — from the choice of ribbon to the note tucked inside. We
-            believe the moment a box is opened should feel as considered as
-            the person receiving it.
+            Every gift is thoughtfully designed to create unforgettable memories — from the choice
+            of ribbon to the note tucked inside. We believe the moment a box is opened should feel
+            as considered as the person receiving it.
           </p>
 
           <div className="mt-8 grid grid-cols-2 gap-4">
@@ -54,9 +52,7 @@ export default function About() {
                 <div className="text-[10px] uppercase tracking-[0.25em] text-emerald-soft">
                   {fact.label}
                 </div>
-                <div className="mt-1 font-display text-lg text-emerald-deep">
-                  {fact.value}
-                </div>
+                <div className="mt-1 font-display text-lg text-emerald-deep">{fact.value}</div>
               </div>
             ))}
           </div>

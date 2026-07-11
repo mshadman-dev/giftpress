@@ -29,8 +29,7 @@ export default function CTASection() {
             Let's craft your next unforgettable gift.
           </h2>
           <p className="mt-4 text-cream/75">
-            Chat with us on WhatsApp — we'll help you choose, personalize and
-            deliver.
+            Chat with us on WhatsApp — we'll help you choose, personalize and deliver.
           </p>
           <motion.a
             href={getWhatsAppLink()}

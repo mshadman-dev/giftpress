@@ -11,9 +11,7 @@ export default function StatsBar() {
       <div className="container-lux py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
         {STATS.map((stat) => (
           <div key={stat.label}>
-            <div className="font-display text-3xl md:text-4xl text-emerald-deep">
-              {stat.value}
-            </div>
+            <div className="font-display text-3xl md:text-4xl text-emerald-deep">{stat.value}</div>
             <div className="mt-1 text-xs md:text-sm tracking-[0.15em] uppercase text-muted-foreground">
               {stat.label}
             </div>

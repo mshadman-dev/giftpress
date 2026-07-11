@@ -18,9 +18,17 @@ export default function Layout() {
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={location.pathname}
-            initial={prefersReducedMotion ? { opacity: 1, y: 0, filter: "blur(0px)" } : { opacity: 0, y: 12, filter: "blur(4px)" }}
+            initial={
+              prefersReducedMotion
+                ? { opacity: 1, y: 0, filter: "blur(0px)" }
+                : { opacity: 0, y: 12, filter: "blur(4px)" }
+            }
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-            exit={prefersReducedMotion ? { opacity: 1, y: 0, filter: "blur(0px)" } : { opacity: 0, y: -8, filter: "blur(4px)" }}
+            exit={
+              prefersReducedMotion
+                ? { opacity: 1, y: 0, filter: "blur(0px)" }
+                : { opacity: 0, y: -8, filter: "blur(4px)" }
+            }
             transition={transition}
             className="min-h-full will-change-transform will-change-opacity will-change-filter"
             style={{ transform: "translateZ(0)" }}

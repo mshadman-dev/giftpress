@@ -18,11 +18,7 @@ export default function Bestsellers() {
       viewport={{ once: true, amount: 0.16 }}
     >
       <div className="flex items-end justify-between gap-6 flex-wrap">
-        <SectionHeading
-          align="left"
-          eyebrow="Loved by customers"
-          title="Our bestsellers"
-        />
+        <SectionHeading align="left" eyebrow="Loved by customers" title="Our bestsellers" />
         <Link
           to="/shop"
           className="text-sm text-emerald-deep hover:text-gold inline-flex items-center gap-2"

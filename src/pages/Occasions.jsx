@@ -21,11 +21,7 @@ export default function Occasions() {
       <section className="container-lux pb-24">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {occasionCards.map((occasion) => (
-            <Link
-              key={occasion.title}
-              to="/shop"
-              className="card-lux group flex flex-col"
-            >
+            <Link key={occasion.title} to="/shop" className="card-lux group flex flex-col">
               <div className="relative aspect-[4/3] overflow-hidden">
                 <img
                   src={occasion.image}
@@ -35,12 +31,8 @@ export default function Occasions() {
                 />
               </div>
               <div className="p-6">
-                <div className="font-display text-2xl text-emerald-deep">
-                  {occasion.title}
-                </div>
-                <p className="mt-1 text-sm text-muted-foreground">
-                  {occasion.description}
-                </p>
+                <div className="font-display text-2xl text-emerald-deep">{occasion.title}</div>
+                <p className="mt-1 text-sm text-muted-foreground">{occasion.description}</p>
                 <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-gold group-hover:gap-3 transition-all">
                   Shop {occasion.title} <ArrowRight size={14} />
                 </div>

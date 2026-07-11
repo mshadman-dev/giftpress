@@ -15,12 +15,7 @@ export default function Contact() {
       </div>
 
       <div className="mt-14 grid md:grid-cols-3 gap-5">
-        <a
-          href={getWhatsAppLink()}
-          target="_blank"
-          rel="noreferrer"
-          className="card-lux p-8 group"
-        >
+        <a href={getWhatsAppLink()} target="_blank" rel="noreferrer" className="card-lux p-8 group">
           <div className="w-12 h-12 rounded-full bg-whatsapp/15 text-whatsapp flex items-center justify-center">
             <MessageCircle size={20} />
           </div>
@@ -61,8 +56,8 @@ export default function Contact() {
           Ready to plan your next gift?
         </h2>
         <p className="mt-3 text-muted-foreground max-w-xl mx-auto">
-          Tell us the occasion, the recipient and a delivery date — we'll
-          suggest ideas within your budget.
+          Tell us the occasion, the recipient and a delivery date — we'll suggest ideas within your
+          budget.
         </p>
         <div className="mt-8 flex gap-3 justify-center flex-wrap">
           <a href={getWhatsAppLink()} target="_blank" rel="noreferrer" className="btn-emerald">

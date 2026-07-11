@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 import { getWhatsAppLink } from "../data/site";
-import { buttonHover, hoverLift, hoverZoom, staggerItem } from "../animations";
+import { hoverLift, hoverZoom, staggerItem } from "../animations";
 
 const BADGE_STYLES = {
   "Best Seller": "bg-emerald-deep text-cream",
@@ -25,7 +25,9 @@ export default function ProductCard({ product }) {
       <motion.div
         className="pointer-events-none absolute inset-0 rounded-[inherit] border border-transparent transition-colors duration-300 group-hover:border-gold/50"
         initial={false}
-        animate={{ boxShadow: prefersReducedMotion ? "none" : "inset 0 0 0 1px rgba(212,175,55,0.12)" }}
+        animate={{
+          boxShadow: prefersReducedMotion ? "none" : "inset 0 0 0 1px rgba(212,175,55,0.12)",
+        }}
       />
       <div className="relative aspect-[4/5] overflow-hidden bg-muted">
         <motion.img
@@ -52,16 +54,18 @@ export default function ProductCard({ product }) {
         </p>
         <div className="mt-5 flex items-center justify-between gap-3">
           <div>
-            <div className="text-[10px] uppercase tracking-[0.22em] text-emerald-soft">
-              From
-            </div>
+            <div className="text-[10px] uppercase tracking-[0.22em] text-emerald-soft">From</div>
             <div className="font-display text-xl text-emerald-deep">₹{price}</div>
           </div>
           <motion.a
             href={getWhatsAppLink(title)}
             target="_blank"
             rel="noreferrer"
-            whileHover={prefersReducedMotion ? { scale: 1 } : { y: -2, scale: 1.01, transition: { duration: 0.2, ease: [0.22, 1, 0.36, 1] } }}
+            whileHover={
+              prefersReducedMotion
+                ? { scale: 1 }
+                : { y: -2, scale: 1.01, transition: { duration: 0.2, ease: [0.22, 1, 0.36, 1] } }
+            }
             whileTap={{ scale: 0.98 }}
             initial={false}
             animate={{ y: 0, opacity: 1 }}

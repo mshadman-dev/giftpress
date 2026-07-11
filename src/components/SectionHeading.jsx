@@ -13,9 +13,7 @@ export default function SectionHeading({
   className = "",
 }) {
   const alignClasses =
-    align === "center"
-      ? "text-center items-center mx-auto"
-      : "text-left items-start";
+    align === "center" ? "text-center items-center mx-auto" : "text-left items-start";
 
   return (
     <motion.div

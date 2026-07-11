@@ -29,7 +29,7 @@ export function useMagneticButton({ strength = 0.16 } = {}) {
       y.set(offsetY);
       scale.set(1.01);
     },
-    [scale, strength, x, y],
+    [scale, strength, x, y]
   );
 
   const onLeave = useCallback(() => {
@@ -62,7 +62,7 @@ export function useParallaxCard({ maxTilt = 5, strength = 0.08 } = {}) {
       rotateX.set(offsetY * -maxTilt);
       scale.set(1.004);
     },
-    [maxTilt, rotateX, rotateY, scale, strength, x, y],
+    [maxTilt, rotateX, rotateY, scale, strength, x, y]
   );
 
   const onLeave = useCallback(() => {

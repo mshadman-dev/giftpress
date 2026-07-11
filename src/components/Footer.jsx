@@ -12,9 +12,8 @@ export default function Footer() {
         <div className="lg:col-span-2 max-w-md">
           <div className="font-display text-2xl">The Gift Press</div>
           <p className="mt-3 text-cream/70 leading-relaxed">
-            Crafting memories with love — a premium gifting studio in Udupi,
-            handcrafting hampers, bouquets and personalized keepsakes for every
-            occasion.
+            Crafting memories with love — a premium gifting studio in Udupi, handcrafting hampers,
+            bouquets and personalized keepsakes for every occasion.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a
@@ -37,9 +36,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <div className="text-xs uppercase tracking-[0.25em] text-gold-soft mb-4">
-            Explore
-          </div>
+          <div className="text-xs uppercase tracking-[0.25em] text-gold-soft mb-4">Explore</div>
           <ul className="space-y-2 text-cream/80 text-sm">
             <li>
               <Link to="/shop" className="hover:text-gold-soft">
@@ -70,9 +67,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <div className="text-xs uppercase tracking-[0.25em] text-gold-soft mb-4">
-            Studio
-          </div>
+          <div className="text-xs uppercase tracking-[0.25em] text-gold-soft mb-4">Studio</div>
           <p className="text-sm text-cream/80 flex items-start gap-2">
             <MapPin size={16} className="mt-0.5 shrink-0" />
             <span>

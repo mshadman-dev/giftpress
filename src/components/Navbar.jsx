@@ -1,5 +1,12 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform, useMotionValueEvent } from "framer-motion";
+import {
+  AnimatePresence,
+  motion,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+  useMotionValueEvent,
+} from "framer-motion";
 import { NavLink, Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { getWhatsAppLink } from "../data/site";
@@ -23,7 +30,13 @@ function navLinkClass({ isActive, isMobile = false }) {
     isMobile
       ? ""
       : "after:absolute after:left-1/2 after:-bottom-1.5 after:h-[1px] after:w-0 after:-translate-x-1/2 after:bg-emerald-deep after:transition-all after:duration-300",
-    isActive ? (isMobile ? "text-emerald-deep" : "text-emerald-deep after:w-full") : isMobile ? "" : "hover:after:w-full",
+    isActive
+      ? isMobile
+        ? "text-emerald-deep"
+        : "text-emerald-deep after:w-full"
+      : isMobile
+        ? ""
+        : "hover:after:w-full",
   ].join(" ");
 }
 
@@ -97,7 +110,10 @@ export default function Navbar() {
         WebkitBackdropFilter: headerBlur,
       }}
     >
-      <div className="container-lux flex items-center justify-between gap-4 px-4 sm:px-6 lg:px-8" style={{ minHeight: headerHeight }}>
+      <div
+        className="container-lux flex items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"
+        style={{ minHeight: headerHeight }}
+      >
         <motion.div
           initial={{ opacity: 0, y: 8, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -118,7 +134,11 @@ export default function Navbar() {
           <motion.span
             className="absolute bottom-[-6px] h-[2px] rounded-full bg-gold"
             animate={{ left: indicator.left, width: indicator.width }}
-            transition={prefersReducedMotion ? { duration: 0.01 } : { duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            transition={
+              prefersReducedMotion
+                ? { duration: 0.01 }
+                : { duration: 0.22, ease: [0.22, 1, 0.36, 1] }
+            }
           />
           {NAV_LINKS.map((link, index) => (
             <NavLink
@@ -179,7 +199,11 @@ export default function Navbar() {
               className="fixed inset-0 z-50 flex flex-col bg-cream/95 px-6 py-6 sm:px-8"
             >
               <div className="flex items-center justify-between">
-                <Link to="/" onClick={() => setMenuOpen(false)} className="flex flex-col leading-none">
+                <Link
+                  to="/"
+                  onClick={() => setMenuOpen(false)}
+                  className="flex flex-col leading-none"
+                >
                   <span className="font-display text-[1.2rem] tracking-[0.2em] text-emerald-deep">
                     The Gift Press
                   </span>

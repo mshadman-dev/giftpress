@@ -14,9 +14,8 @@ export default function OccasionBanner() {
             </h2>
           </div>
           <p className="text-cream/75 text-lg leading-relaxed">
-            Whether it's a milestone birthday, a first baby, an anniversary or a
-            corporate celebration — we style each hamper to the story you want
-            to tell.
+            Whether it's a milestone birthday, a first baby, an anniversary or a corporate
+            celebration — we style each hamper to the story you want to tell.
           </p>
         </div>
 

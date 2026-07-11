@@ -41,10 +41,7 @@ export default function Services() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.16 }}
       >
-        <SectionHeading
-          eyebrow="Our Studio"
-          title="Premium services, delivered with care"
-        />
+        <SectionHeading eyebrow="Our Studio" title="Premium services, delivered with care" />
 
         <motion.div
           className="mt-14 grid md:grid-cols-3 lg:grid-cols-5 gap-5"
@@ -64,9 +61,7 @@ export default function Services() {
                 <Icon size={18} />
               </div>
               <div className="mt-5 font-display text-lg text-emerald-deep">{title}</div>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                {description}
-              </p>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{description}</p>
             </motion.div>
           ))}
         </motion.div>
